@@ -10,7 +10,7 @@ from supabase import create_client, Client
 # 0. 페이지 기본 설정 및 보안 헤더
 # ==========================================
 st.set_page_config(
-    page_title="대박 AI 에이전트",
+    page_title="대박 AI",
     page_icon="📈",
     layout="wide",
     initial_sidebar_state="collapsed"
@@ -130,7 +130,7 @@ def search_blog_context(query: str, match_count: int = 5) -> str:
 # ==========================================
 # 6. 메인 UI 화면 구성
 # ==========================================
-st.title("📈 대박 AI 에이전트")
+st.title("📈 대박 AI")
 st.caption("5,700여 개 블로그 데이터 기반 시점별 경제 분석 및 통섭형 주식 지식 튜터")
 
 # 화면 상단 면책 공지

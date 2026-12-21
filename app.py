@@ -208,4 +208,4 @@ if query:
                 st.markdown(final_answer)
                 st.session_state.messages.append({"role": "assistant", "content": final_answer})
             except Exception as e:
-                st.error("답변 생성 중 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.")
+                st.error(f"오류 원인: {e}")

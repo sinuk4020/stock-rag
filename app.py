@@ -63,7 +63,7 @@ if not st.session_state.authenticated:
                 f"""
                 <div style="margin-bottom: 12px;">
                     <img src="data:image/png;base64,{LOGO_B64}"
-                         style="width:76px; height:76px; border-radius:20px; background:#FFFFFF; object-fit:contain; padding:6px;" />
+                         style="width:76px; height:76px; border-radius:20px; object-fit:cover; display:block;" />
                 </div>
                 """,
                 unsafe_allow_html=True,
@@ -155,7 +155,7 @@ with header_col:
             f"""
             <div style="display:flex; align-items:center; gap:14px; margin: 6px 0 8px 0;">
                 <img src="data:image/png;base64,{LOGO_B64}"
-                     style="width:44px; height:44px; border-radius:12px; background:#FFFFFF; object-fit:contain; padding:4px;" />
+                     style="width:44px; height:44px; border-radius:12px; object-fit:cover; display:block;" />
                 <span style="font-size:32px; font-weight:700; color:#FFFFFF; line-height:1.2;">대박스탁 AI</span>
             </div>
             """,
